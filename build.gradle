@@ -4,15 +4,16 @@ buildscript {
         gradlePluginPortal()
     }
     dependencies {
+        classpath 'com.palantir.baseline-error-prone:gradle-baseline-error-prone:0.34.0'
         classpath 'com.palantir.gradle.jdks:gradle-jdks:0.86.0'
         classpath 'com.palantir.gradle.jdkslatest:gradle-jdks-latest:0.40.0'
         classpath 'com.palantir.jakartapackagealignment:jakarta-package-alignment:0.7.0'
         classpath 'com.palantir.gradle.externalpublish:gradle-external-publish-plugin:2.7.0'
         classpath 'com.palantir.gradle.failure-reports:gradle-failure-reports:1.23.0'
-        classpath 'com.palantir.javaformat:gradle-palantir-java-format:2.72.0'
-        classpath 'com.palantir.suppressible-error-prone:gradle-suppressible-error-prone:2.15.0'
+        classpath 'com.palantir.javaformat:gradle-palantir-java-format:2.100.0'
+        classpath 'com.palantir.suppressible-error-prone:gradle-suppressible-error-prone:2.35.0'
         classpath 'com.palantir.gradle.consistentversions:gradle-consistent-versions:3.23.0'
-        classpath 'com.palantir.baseline:gradle-baseline-java:6.16.0'
+        classpath 'com.palantir.baseline:gradle-baseline-java:7.9.0'
         classpath 'com.palantir.gradle.gitversion:gradle-git-version:5.2.0'
         classpath 'com.palantir.gradle.idea-configuration:gradle-idea-configuration:0.14.0'
         classpath 'org.unbroken-dome.gradle-plugins:gradle-testsets-plugin:4.1.0'
@@ -29,6 +30,7 @@ apply plugin: 'com.palantir.baseline-java-versions'
 apply plugin: 'com.palantir.jdks.latest'
 
 javaVersions {
+    javaCompiler = 21
     libraryTarget = 17
 }
 
